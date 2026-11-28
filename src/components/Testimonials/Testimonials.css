@@ -1,0 +1,144 @@
+.testimonials-section {
+  padding: 100px 0;
+  background: var(--off-white);
+}
+
+.t-header {
+  text-align: center;
+  margin-bottom: 52px;
+}
+
+.t-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.t-card {
+  background: #fff;
+  border-radius: var(--radius-lg);
+  padding: 36px 32px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(0,0,0,0.04);
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.t-card:hover, .active-t {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: rgba(201,168,76,0.2);
+}
+
+.t-quote-icon {
+  color: var(--gold);
+  opacity: 0.5;
+  flex-shrink: 0;
+}
+
+.t-text {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-style: italic;
+  color: var(--charcoal);
+  line-height: 1.75;
+  flex: 1;
+}
+
+.t-footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--border);
+  padding-top: 20px;
+}
+
+.t-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--gold-light);
+  flex-shrink: 0;
+}
+
+.t-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--charcoal);
+}
+
+.t-location {
+  font-size: 11px;
+  color: var(--soft-gray);
+  margin-top: 2px;
+}
+
+.t-stars {
+  display: flex;
+  gap: 2px;
+  margin-left: auto;
+}
+
+/* Mobile carousel */
+.mobile-t { display: none; }
+.desktop-t { display: grid; }
+
+.t-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.t-nav-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border);
+  background: #fff;
+  color: var(--charcoal);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s;
+}
+
+.t-nav-btn:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.t-dots { display: flex; gap: 8px; align-items: center; }
+
+.t-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--light-gray);
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s;
+}
+
+.t-dot.active {
+  width: 24px;
+  border-radius: 50px;
+  background: var(--gold);
+}
+
+@media (max-width: 900px) {
+  .desktop-t { display: none; }
+  .mobile-t { display: block; }
+}
+
+@media (max-width: 600px) {
+  .testimonials-section { padding: 70px 0; }
+  .t-card { padding: 28px 24px; }
+}
